@@ -1,6 +1,7 @@
 ## Strentutie 6.10.2017
 
 Pritomni: vsetci
+
 Zapisuje: Andrej Jursa
 
 Riesili sme: Pridelenie projektu, stretnutie so zadavatelom, vytvorenie teamu a repozitaru, organizacia roly v skupine.
