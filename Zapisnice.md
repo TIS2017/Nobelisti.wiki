@@ -10,3 +10,4 @@ Co mame spravit: Do dalsieho stretnutia si ludia pozru tieto technologie:
 + Symfony 3 | http://symfony.com/doc/current/index.html
 + Doctrine 2.5 | http://www.doctrine-project.org/projects/orm.html
 + Twig template engine 2 | https://twig.symfony.com/doc/2.x/
++ Composer | https://twig.symfony.com/doc/2.x/
