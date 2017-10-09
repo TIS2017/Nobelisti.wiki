@@ -1,4 +1,4 @@
-## Strentutie 9.10.2017
+## Stretnutie 9.10.2017
 
 Pritomni: 
 
