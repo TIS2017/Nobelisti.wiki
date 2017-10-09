@@ -1,4 +1,4 @@
-## Strentutie 6.10.2017
+## Stretnutie 6.10.2017
 
 Pritomni: vsetci
 
