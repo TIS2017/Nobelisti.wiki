@@ -18,3 +18,20 @@ Co mame spravit: Do dalsieho stretnutia si ludia pozru tieto technologie:
 + Doctrine 2.5 | http://www.doctrine-project.org/projects/orm.html
 + Twig template engine 2 | https://twig.symfony.com/doc/2.x/
 + Composer | https://getcomposer.org/ (repozitar na https://packagist.org/)
+
+## Zapisnica 13.10.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: vsetci clenovia timu
+
+Co sa dialo v poslednom tyzdni:
+
++ Zolo vytvoril docker a pripravil supis poziadaviek
++ Viktoria a Rado studovali Symfony (Rado aj Doctrine)
++ Alex rozchodila docker na macu
+
+Co sa bude diat v dalsom tyzdni:
+
++ Team sa pojde poradit o pripravenom supise poziadaviek so zadavatelmi
++ Team zacne spisovat finalnu verziu dokumentu katalogu poziadaviek
