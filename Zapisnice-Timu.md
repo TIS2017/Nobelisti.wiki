@@ -1,14 +1,26 @@
 ## Stretnutie 9.10.2017
 
-Pritomni: vsetci
+**Pritomni:** vsetci
 
-Zapisuje: Viktoria Simsikova
+**Zapisuje:** Viktoria Simsikova
 
-Riesili sme: 
+**Riesili sme:** 
 Zrekapitulovali sme si, kto si co pozrel z technologii s ktorymi budeme pracovat. 
-Dohodli sme sa na rozdeleni uloh pre tento tyzden nasledovne:
+**Dohodli sme sa na rozdeleni uloh pre tento tyzden nasledovne:**
 - vsetci si rozbehame prostredie
 - spolu vytvorime user stories, ktore preberieme so zadavatelom na dohodnutom stretnuti
 - budeme pokracovat dalej v oboznameni sa so Symfony ako napr. posielanie emailov, vytvorenie formularov, prepojenie s Bootstrapom
 - @Rado vytvori strukturu dokumentacie
 - @Zoli vytvori a rozbeha projekt, navrhne databazu
+
+## Stretnutie 13.10.2017
+
+**Priomni:** Zoli, Alex, Rado, Petra, Tomas
+
+**Zapisuje:** Zoli
+
+**Riesili sme:**
+Presli sme si nasu predstvu o aplikacii, zadavatel nam blizsie specifikoval vsetky jeho poziadavky na projekt.
+
+**Treba spravit:**
+- Spisat katalog poziadaviek a poslat ho na schvalenie zadavatelom.
