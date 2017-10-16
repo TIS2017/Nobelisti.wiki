@@ -24,3 +24,16 @@ Presli sme si nasu predstvu o aplikacii, zadavatel nam blizsie specifikoval vset
 
 **Treba spravit:**
 - Spisat katalog poziadaviek a poslat ho na schvalenie zadavatelom.
+
+
+## Stretnutie 16.10.2017
+
+**Priomni:** Vsetci
+
+**Zapisuje:** Zoli
+
+**Riesili sme:**
+Presli sme si feedback co sme dostali na katalog poziadaviek, rozdelili sme si jednotlive body z feedbacku na opravu.
+
+**Treba spravit:**
+- Implementovat pozadovane zmeny z feedbacku.
