@@ -35,3 +35,19 @@ Co sa bude diat v dalsom tyzdni:
 
 + Team sa pojde poradit o pripravenom supise poziadaviek so zadavatelmi
 + Team zacne spisovat finalnu verziu dokumentu katalogu poziadaviek
+
+## Zapisnica 20.10.2017
+
+Pritomni: vsetkci okrem Viktorie
+
+Zapisuje: Andrej Jursa
+
+Co sa riesilo:
+
+- doladenie katalogu poziadaviek
+
+Co sa ma riesit do buduceho tyzdna:
+
+- dokoncit katalog poziadaviek podla pripomienok z stretnutia
+- ak bude katalog ok, zacat pracovat na navrhu aplikacie
+- popri tom si citat a skusat planovane technologie
