@@ -37,3 +37,17 @@ Presli sme si feedback co sme dostali na katalog poziadaviek, rozdelili sme si j
 
 **Treba spravit:**
 - Implementovat pozadovane zmeny z feedbacku.
+
+
+## Stretnutie 23.10.2017
+
+**Priomni:** Vsetci
+
+**Zapisuje:** Zoli
+
+**Riesili sme:**
+- Dokoncili sme katalog poziadaviek, presli sme si finalnu verziu
+- Dohodli sme sa na praci na dalsi tyzden, pozrieme si ako ma vyzerat technicka dokumentacia
+
+**Treba spravit:**
+- Cez vikend zacat pracovat na technickej dokumentacii
