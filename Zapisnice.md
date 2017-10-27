@@ -51,3 +51,13 @@ Co sa ma riesit do buduceho tyzdna:
 - dokoncit katalog poziadaviek podla pripomienok z stretnutia
 - ak bude katalog ok, zacat pracovat na navrhu aplikacie
 - popri tom si citat a skusat planovane technologie
+
+Zapisnica: 27.10.2017
+
+Zapisuje: Andrej Jursa
+
+Topic: riesenie navrhu db a inych veci spojenych s implementaciou
+
+- vyriesena zostava modelov (databazova schema)
+- vyriesili sme komunikacne nezhody
+- trochu sme sa pozreli na katalog poziadaviek
