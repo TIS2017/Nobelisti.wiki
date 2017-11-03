@@ -52,12 +52,30 @@ Co sa ma riesit do buduceho tyzdna:
 - ak bude katalog ok, zacat pracovat na navrhu aplikacie
 - popri tom si citat a skusat planovane technologie
 
-Zapisnica: 27.10.2017
+## Zapisnica: 27.10.2017
 
 Zapisuje: Andrej Jursa
+
+Dodatocne stretnutie k databazovemu navrhu.
 
 Topic: riesenie navrhu db a inych veci spojenych s implementaciou
 
 - vyriesena zostava modelov (databazova schema)
 - vyriesili sme komunikacne nezhody
 - trochu sme sa pozreli na katalog poziadaviek
+
+## Zapisnica 03.11.2017
+
+Zapisuje: Andrej Jursa
+
+Pritomni: Zolo, Rado
+
+Riesili sme:
+
+- navrh databazy
+- navrh UI
+- diskutovali sme o navrhovom dokumente
+
+Do buduceho tyzdna:
+
+- pripravit navrhovy dokument
