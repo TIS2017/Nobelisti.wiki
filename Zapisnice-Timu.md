@@ -51,3 +51,20 @@ Presli sme si feedback co sme dostali na katalog poziadaviek, rozdelili sme si j
 
 **Treba spravit:**
 - Cez vikend zacat pracovat na technickej dokumentacii
+
+
+## Stretnutie 7.11.2017
+
+**Priomni:** Vsetci
+
+**Zapisuje:** Alexandra
+
+**Riesili sme:**
+- Rozdelili sme si úlohy ohľadne diagramov, wireframov, databázy, šablón a ostatného čo treba spraviť pre potreby návrhu.
+- Rozdelili sme si časti návrhu. Každý z nás napíše nejakú.
+
+**Treba spravit:**
+- Dokoncit wireframy + napisat o nich
+- Spisat informacie o sablonach
+- diagramy + napisat o nich
+- Napisat navrh (uvod + zvysne kapitoly)
