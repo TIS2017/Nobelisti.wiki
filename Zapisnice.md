@@ -90,3 +90,4 @@ Riesili sme:
 
 Do buduceho tyzdna:
 
+- pokusit sa dokoncit dokument navrhu
