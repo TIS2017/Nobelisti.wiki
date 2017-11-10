@@ -79,3 +79,14 @@ Riesili sme:
 Do buduceho tyzdna:
 
 - pripravit navrhovy dokument
+
+## Zapisnica 10.11.2017
+
+Pritomni: Zolo, Viktoria, 
+
+Riesili sme:
+
+- prezerali sme dokument navrhu
+
+Do buduceho tyzdna:
+
