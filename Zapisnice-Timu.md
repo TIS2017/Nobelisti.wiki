@@ -68,3 +68,23 @@ Presli sme si feedback co sme dostali na katalog poziadaviek, rozdelili sme si j
 - Spisat informacie o sablonach
 - diagramy + napisat o nich
 - Napisat navrh (uvod + zvysne kapitoly)
+
+## Stretnutie 20.11.2017
+
+**Pritomni:** Vsetci
+
+**Zapisuje:** Radovan
+
+**Riesili sme:**
+- Co treba dorobit v navrhu.
+- Komponenty a diagramy
+- Dohodnute stretnutia
+
+**Treba spravit:**
+- Dorobit v navrhu:
+  - Komponenty
+  - Diagramy komponentov
+  - Stavovy diagram
+  - Prerekvizity
+- Pripravit sa na rozdelovanie taskov (studovat symfony...), predbezne rozdelovanie 1. 12.
+- Implementacia a dokoncenie prveho kodu 9. 12. - 10. 12.
