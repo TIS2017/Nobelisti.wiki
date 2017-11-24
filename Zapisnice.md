@@ -91,3 +91,17 @@ Riesili sme:
 Do buduceho tyzdna:
 
 - pokusit sa dokoncit dokument navrhu
+
+## Zapisnica 24.11.2017
+
+Pritomni: vsetci okrem Viktorie
+
+Riesili sme:
+
+- navrh, sekvencny diagram
+- prisiel Peter Kopac a riesila sa aplikacia celkovo a detailne databazovy model
+
+Do buduceho tyzdna:
+
+- implementovat do dokumentacie prediskutovane upravy a dokoncit dokumentaciu navrhu
+- zacas riesit testovacie scenare
