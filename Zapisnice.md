@@ -105,3 +105,17 @@ Do buduceho tyzdna:
 
 - implementovat do dokumentacie prediskutovane upravy a dokoncit dokumentaciu navrhu
 - zacas riesit testovacie scenare
+
+## Zapisnica 28.11.2017
+
+Pritomni: Zoli, Alexandra, Tomas
+
+Riesili sme:
+
+- zmenu databazoveho modelu tak ako ju navrhol Peto Kopac
+- zmeny v systeme spojene s touto zmenou
+- odobrenie wireframe-ov
+- ostatne implementacne detaily (odosielanie e-mailov ako batch processing, ...)
+
+Do buduceho tyzdna:
+- Tomas si este raz prezrie dokument "navrh" a da feedback
