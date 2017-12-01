@@ -119,3 +119,13 @@ Riesili sme:
 
 Do buduceho tyzdna:
 - Tomas si este raz prezrie dokument "navrh" a da feedback
+
+## Zapisnica 01.12.2017
+
+Pritimni: vsetci
+
+- hodnotili sme testovacie scenare, su super, aj ked tam niektore eventuality este chybaju na otestovanie
+
+Do buducna:
+
+- finisovat testovacie scenare
