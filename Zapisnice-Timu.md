@@ -88,3 +88,35 @@ Presli sme si feedback co sme dostali na katalog poziadaviek, rozdelili sme si j
   - Prerekvizity
 - Pripravit sa na rozdelovanie taskov (studovat symfony...), predbezne rozdelovanie 1. 12.
 - Implementacia a dokoncenie prveho kodu 9. 12. - 10. 12.
+
+
+## Stretnutie 27.11.2017
+
+**Pritomni:** Vsetci
+
+**Zapisuje:** Zoli
+
+**Riesili sme:**
+- Co ideme v utorok odprezentovat Tomasovi
+- Treba zacat robit na testovacich scenaroch
+
+**Treba spravit:**
+- Testovacie scenare
+
+
+
+## Stretnutie 1.12.2017
+
+**Pritomni:** Zoli, Alex, Viki
+
+**Zapisuje:** Zoli
+
+**Riesili sme:**
+- Implementacia 
+- Rozdelili sme projekt na tasky
+
+**Treba spravit:**
+- Kazdy si rozbehat docker
+- Pridat vsetky dependencie do dockera
+- Pridat tasky na github
+
