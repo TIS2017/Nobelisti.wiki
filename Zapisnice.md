@@ -129,3 +129,16 @@ Pritimni: vsetci
 Do buducna:
 
 - finisovat testovacie scenare
+
+## Zapisnica 08.12.2017
+
+Pritomni: vsetci
+
+Co sme riesili:
+
+- riesili sme problemy s dockerom na Mac-u
+- testovacie scenare su hotove
+
+Do salsieho tyzdna:
+
+- zacat s implementaciou, aby bol prototyp este pred vianocami
