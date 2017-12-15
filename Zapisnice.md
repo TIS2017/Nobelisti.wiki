@@ -142,3 +142,15 @@ Co sme riesili:
 Do salsieho tyzdna:
 
 - zacat s implementaciou, aby bol prototyp este pred vianocami
+
+## Zapisnica 15.12.2017
+
+Pritomni: vsetci
+
+Co sme riesili:
+
+- pozerali sme kod
+
+Do dalsieho tyzna:
+
+- upravit formulare podla symfony best practice
